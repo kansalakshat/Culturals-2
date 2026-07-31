@@ -11,6 +11,7 @@ const LINKS = [
   { to: "/events", label: "Events", short: "Events" },
   { to: "/gallery", label: "Gallery", short: "Gallery" },
   { to: "/contact", label: "Contact Us", short: "Contact" },
+  { to: "/auth", label: "Login", short: "Login" },
 ];
 
 const spring = { type: "spring", stiffness: 500, damping: 42 } as const;
