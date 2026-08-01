@@ -1,7 +1,8 @@
-import { useState } from "react";
-import { motion } from "motion/react";
+import { useEffect, useRef, useState } from "react";
+import { motion, useReducedMotion } from "motion/react";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
 import { CLUBS, Club } from "../data";
+import { advance, arcY, layoutFor, seed } from "../fanCore";
 import { cn } from "../utils";
 
 const LOREM =
@@ -9,57 +10,125 @@ const LOREM =
 
 type Member = { name: string; role: string; image: string };
 
-/* Member cards revolving along a semi-circle (only the top arc is visible).
-   ponytail: R/height tuned for ~4-10 members; adjust the two numbers to rescale. */
-const R = 340;
+/* Member cards ride an ellipse that spans the screen edge to edge — rising from
+   the bottom-left corner, peaking mid-screen, meeting the baseline again at the
+   right edge — recycling to the far side when there's room. Same belt on every
+   device; card size, arc and speed all scale off the measured width.
+   The maths and its tuning knobs live in ../fanCore. */
 
-const Card = ({ m }: { m: Member }) => (
-  <div className="w-[150px] rounded-2xl overflow-hidden bg-green border border-ink/30 shadow-xl">
-    <div className="h-[180px] bg-green-d overflow-hidden">
+const Card = ({ m, w }: { m: Member; w: number }) => (
+  <div
+    className="rounded-2xl overflow-hidden bg-green border border-ink/30 shadow-xl"
+    style={{ width: w }}
+  >
+    <div className="bg-green-d overflow-hidden" style={{ height: Math.round(w * 1.2) }}>
       <img src={m.image} alt={m.name} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
     </div>
     <div className="py-2 px-2 text-center">
-      <div className="text-stone font-semibold uppercase tracking-wide text-[12px] leading-tight">{m.name}</div>
-      <div className="text-cream/70 text-[11px] mt-0.5">{m.role}</div>
+      <div className="text-stone font-semibold uppercase tracking-wide text-[11px] sm:text-[12px] leading-tight">{m.name}</div>
+      <div className="text-cream/70 text-[10px] sm:text-[11px] mt-0.5">{m.role}</div>
     </div>
   </div>
 );
 
 const FanCore = ({ members }: { members: Member[] }) => {
-  const step = 360 / Math.max(1, members.length);
+  const reduced = useReducedMotion();
+  const wrapRef = useRef<HTMLDivElement>(null);
+  const nodes = useRef<(HTMLDivElement | null)[]>([]);
+
+  // Geometry is measured against the VIEWPORT, not this element — the element
+  // lives inside a max-width column, so using its own width would spawn cards at
+  // the column edges (i.e. mid-screen on a wide monitor). `offset` is how far
+  // this element's centre sits from the viewport centre, so x can be reasoned
+  // about in viewport space and converted back at paint time.
+  const [{ vw, offset }, setGeom] = useState({ vw: 0, offset: 0 });
+  const lay = layoutFor(vw || 1280);
+
+  // ResizeObserver + resize: catches zoom, orientation change, scrollbar
+  // appearing, and layout settling after fonts/images load — any of which would
+  // leave a one-shot measurement stale.
+  useEffect(() => {
+    const wrap = wrapRef.current;
+    if (!wrap) return;
+    const measure = () => {
+      // clientWidth of <html> is the visible width, excluding any scrollbar.
+      const next = document.documentElement.clientWidth;
+      const rect = wrap.getBoundingClientRect();
+      setGeom((prev) => {
+        const off = rect.left + rect.width / 2 - next / 2;
+        return prev.vw === next && Math.abs(prev.offset - off) < 0.5
+          ? prev
+          : { vw: next, offset: off };
+      });
+    };
+    const ro = new ResizeObserver(measure);
+    ro.observe(wrap);
+    window.addEventListener("resize", measure);
+    measure();
+    return () => {
+      ro.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+  }, []);
+
+  useEffect(() => {
+    if (reduced || !vw) return;
+
+    const l = layoutFor(vw);
+    const xs = seed(l, members.length);
+    let raf = 0;
+    let prev = performance.now();
+
+    const frame = (now: number) => {
+      const dt = Math.min(0.05, (now - prev) / 1000); // clamp: tab-switch jumps
+      prev = now;
+      advance(xs, dt, l);
+
+      for (let i = 0; i < xs.length; i++) {
+        const node = nodes.current[i];
+        if (!node) continue;
+        node.style.transform = place(xs[i], l);
+      }
+      raf = requestAnimationFrame(frame);
+    };
+
+    raf = requestAnimationFrame(frame);
+    return () => cancelAnimationFrame(raf);
+  }, [members, reduced, vw, offset]);
+
+  // Viewport x -> a transform on an element centred in this column.
+  const place = (x: number, l: typeof lay) =>
+    `translate(calc(-50% + ${(x - offset).toFixed(1)}px), ${(-arcY(x, l)).toFixed(1)}px)`;
+
+  // Reduced motion keeps the same ellipse, just parked: spread across the
+  // visible arc instead of drifting.
+  const parked = (i: number) =>
+    place(
+      members.length > 1
+        ? -lay.half + (i / (members.length - 1)) * 2 * lay.half
+        : 0,
+      lay,
+    );
 
   return (
-    <>
-      {/* desktop: revolving semi-circle */}
-      <div className="relative mx-auto hidden md:block h-[440px] w-full overflow-hidden">
+    /* Sits in a max-width column but paints edge to edge: cards deliberately
+       overflow it, and html/body clip the horizontal spill. */
+    <div
+      ref={wrapRef}
+      className="relative w-full"
+      style={{ height: lay.arc + lay.cardH }}
+    >
+      {members.map((m, i) => (
         <div
-          className="absolute left-1/2 top-full animate-revolve"
-          style={{ width: 2 * R, height: 2 * R, marginLeft: -R, marginTop: -R }}
+          key={i}
+          ref={(el) => { nodes.current[i] = el; }}
+          className="absolute bottom-0 left-1/2 will-change-transform"
+          style={{ transform: reduced ? parked(i) : "translate(-50%, 0)" }}
         >
-          {members.map((m, i) => (
-            <div
-              key={i}
-              className="absolute left-1/2 top-1/2"
-              style={{ transform: `translate(-50%,-50%) rotate(${i * step}deg) translateY(-${R}px)` }}
-            >
-              {/* counter-rotate so cards stay upright as the ring turns */}
-              <div className="animate-revolve-rev">
-                <div style={{ transform: `rotate(${-i * step}deg)` }}>
-                  <Card m={m} />
-                </div>
-              </div>
-            </div>
-          ))}
+          <Card m={m} w={lay.cardW} />
         </div>
-      </div>
-
-      {/* mobile: scroll row */}
-      <div className="md:hidden flex gap-4 overflow-x-auto pb-4 -mx-6 px-6 snap-x">
-        {members.map((m, i) => (
-          <div key={i} className="snap-start shrink-0"><Card m={m} /></div>
-        ))}
-      </div>
-    </>
+      ))}
+    </div>
   );
 };
 
@@ -176,8 +245,10 @@ export const ClubShowcase = ({ type }: { type: "club" | "society" }) => {
         </div>
       </section>
 
-      {/* OUR CORE — fanned arc of tilted cards (Figma structure) */}
-      <section className="max-w-6xl mx-auto px-6 py-16 overflow-hidden">
+      {/* OUR CORE — cards ride a screen-wide ellipse. No overflow-hidden here:
+          the belt deliberately spills past this column to reach the screen
+          edges, and html/body already clip the horizontal overflow. */}
+      <section className="max-w-6xl mx-auto px-6 py-16">
         <h2 className="display text-6xl text-green text-center mb-20">OUR CORE</h2>
         <FanCore members={club.clubMembers} />
       </section>

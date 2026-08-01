@@ -2,28 +2,34 @@ import { NavLink, useLocation } from "react-router-dom";
 import { motion } from "motion/react";
 import { useLayoutEffect, useRef, useState } from "react";
 import { cn } from "../utils";
-import logo from "../assets/logos/logo.png";
+import logo from "../assets/logos/logo.webp";
 
-const LINKS = [
+type NavLinkDef = { to: string; label: string; short: string; also?: string[] };
+
+const LINKS: NavLinkDef[] = [
   { to: "/", label: "Home", short: "Home" },
   { to: "/clubs", label: "Clubs", short: "Clubs" },
   { to: "/societies", label: "Societies", short: "Societies" },
   { to: "/events", label: "Events", short: "Events" },
   { to: "/gallery", label: "Gallery", short: "Gallery" },
   { to: "/contact", label: "Contact Us", short: "Contact" },
-  { to: "/auth", label: "Login", short: "Login" },
+  // Landing on /auth bounces you to one of these once you're signed in; without
+  // them findIndex returns -1 and the marker silently snaps back to Home.
+  { to: "/auth", label: "Login", short: "Login", also: ["/dashboard", "/admin", "/student"] },
 ];
 
 const spring = { type: "spring", stiffness: 500, damping: 42 } as const;
-const R = 48; // logo radius (h-24 = 96px)
+const R = 40; // logo radius (h-20 = 80px) — keep in sync with the img's h-/w- classes
 
-const isActive = (to: string, pathname: string) =>
-  to === "/" ? pathname === "/" : pathname.startsWith(to);
+const isActive = (l: NavLinkDef, pathname: string) =>
+  l.to === "/"
+    ? pathname === "/"
+    : pathname.startsWith(l.to) || (l.also ?? []).some((p) => pathname.startsWith(p));
 
 export const Navbar = () => {
   const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
-  const activeIndex = Math.max(0, LINKS.findIndex((l) => isActive(l.to, pathname)));
+  const activeIndex = Math.max(0, LINKS.findIndex((l) => isActive(l, pathname)));
 
   const itemRefs = useRef<(HTMLLIElement | null)[]>([]);
   const [markerX, setMarkerX] = useState<number | null>(null);
@@ -49,12 +55,20 @@ export const Navbar = () => {
     return () => window.removeEventListener("resize", measure);
   }, [activeIndex]);
 
+  // On /auth the whole bar goes maroon rather than filling up to the logo —
+  // the sliding fill would otherwise leave a green sliver past the last link.
+  const onLogin = LINKS[activeIndex]?.to === "/auth";
   const redWidth = activeIndex === 0 ? 0 : markerX ?? 0;
 
   return (
     <header className="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-[min(97%,1080px)]">
       {/* ---------- desktop: sliding-logo bar ---------- */}
-      <nav className="hidden md:block rounded-[70px] bg-green/95 text-cream backdrop-blur-md shadow-[0_10px_30px_-8px_rgba(0,0,0,0.4)]">
+      <nav
+        className={cn(
+          "hidden md:block rounded-[70px] text-cream backdrop-blur-md shadow-[0_10px_30px_-8px_rgba(0,0,0,0.4)] transition-colors duration-300",
+          onLogin ? "bg-maroon/95" : "bg-green/95"
+        )}
+      >
         <ul className="relative flex items-center justify-between gap-1 px-20 py-5">
           {/* red fill left of the logo */}
           <motion.span
@@ -70,7 +84,7 @@ export const Navbar = () => {
               src={logo}
               alt="IIT Bhilai Culturals"
               aria-hidden
-              className="pointer-events-none absolute top-1/2 z-20 h-24 w-24 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover shadow-lg ring-2 ring-cream/70"
+              className="pointer-events-none absolute top-1/2 z-20 h-20 w-20 -translate-x-1/2 -translate-y-1/2 rounded-full object-cover shadow-lg ring-2 ring-cream/70"
               initial={false}
               animate={{ left: markerX }}
               transition={spring}
@@ -91,7 +105,12 @@ export const Navbar = () => {
       </nav>
 
       {/* ---------- mobile: logo + wrapping links (always visible) ---------- */}
-      <nav className="md:hidden rounded-[26px] bg-green/95 text-cream backdrop-blur-md shadow-[0_10px_30px_-8px_rgba(0,0,0,0.4)] px-2 py-2.5">
+      <nav
+        className={cn(
+          "md:hidden rounded-[26px] text-cream backdrop-blur-md shadow-[0_10px_30px_-8px_rgba(0,0,0,0.4)] px-2 py-2.5 transition-colors duration-300",
+          onLogin ? "bg-maroon/95" : "bg-green/95"
+        )}
+      >
         <div className="flex items-center gap-1.5">
           <img src={logo} alt="IIT Bhilai Culturals" className="h-7 w-7 shrink-0 rounded-full object-cover ring-2 ring-cream/70" />
           <ul className="flex min-w-0 flex-1 items-center justify-between gap-0.5">
@@ -100,12 +119,16 @@ export const Navbar = () => {
                 <NavLink
                   to={l.to}
                   end={l.to === "/"}
-                  className={({ isActive: a }) =>
-                    cn(
-                      "block whitespace-nowrap rounded-full px-1.5 py-1 text-[11px] leading-none transition-colors",
-                      a ? "bg-maroon text-cream" : "text-cream/85 hover:bg-cream/10"
-                    )
-                  }
+                  // our own matcher, not the router's, so Login stays lit on
+                  // /dashboard, /admin and /student too
+                  className={cn(
+                    "block whitespace-nowrap rounded-full px-1.5 py-1 text-[11px] leading-none transition-colors",
+                    // the bar itself is maroon on /auth, so flip the active
+                    // pill to cream or it disappears into the background
+                    isActive(l, pathname)
+                      ? onLogin ? "bg-cream text-maroon" : "bg-maroon text-cream"
+                      : "text-cream/85 hover:bg-cream/10"
+                  )}
                 >
                   {l.short}
                 </NavLink>

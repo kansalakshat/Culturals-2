@@ -10,12 +10,22 @@ import { db } from './db.js';
 
 dotenv.config();
 
+/* No fallbacks for secrets: a default JWT_SECRET lets anyone forge an admin
+   token, and a default mail password ends up committed. Fail loudly instead. */
+const required = (name: string): string => {
+  const value = process.env[name];
+  if (!value) {
+    throw new Error(`Missing required env var ${name} — copy .env.example to .env and fill it in`);
+  }
+  return value;
+};
+
 const app = express();
 const port = process.env.PORT || 5000;
-const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret';
-const SMTP_USER = process.env.SMTP_USER || 'xernmark@gmail.com';
-const SMTP_PASSWORD = process.env.SMTP_PASSWORD || 'edgu rwdt gkfl odav';
-const SMTP_SENDER_EMAIL = process.env.SMTP_SENDER_EMAIL || 'xernmark@gmail.com';
+const JWT_SECRET = required('JWT_SECRET');
+const SMTP_USER = required('SMTP_USER');
+const SMTP_PASSWORD = required('SMTP_PASSWORD');
+const SMTP_SENDER_EMAIL = process.env.SMTP_SENDER_EMAIL || SMTP_USER;
 
 const transporter = nodemailer.createTransport({
   service: 'gmail',
@@ -185,19 +195,22 @@ app.post('/api/equipment', authenticate, adminOnly, (req, res) => {
 });
 
 app.get('/api/bookings', authenticate, (req: any, res) => {
+  // ORDER BY has to stay last — appending a WHERE after it is a syntax error.
   const baseQuery = `
     SELECT b.*, e.name AS equipmentName
     FROM bookings b
     LEFT JOIN equipment e ON e.id = b.equipmentId
-    ORDER BY b.slotDate ASC, b.startTime ASC
   `;
+  const orderBy = ' ORDER BY b.slotDate ASC, b.startTime ASC';
 
   if (req.user.role === 'admin') {
-    const bookings = db.prepare(baseQuery).all();
+    const bookings = db.prepare(baseQuery + orderBy).all();
     return res.json(bookings);
   }
 
-  const bookings = db.prepare(`${baseQuery} WHERE b.requestStatus = 'open' OR b.studentRollNumber = ?`).all(req.user.rollNumber);
+  const bookings = db
+    .prepare(`${baseQuery} WHERE (b.requestStatus = 'open' OR b.studentRollNumber = ?)${orderBy}`)
+    .all(req.user.rollNumber);
   res.json(bookings);
 });
 
@@ -296,19 +309,22 @@ app.put('/api/bookings/:id', authenticate, adminOnly, (req, res) => {
 });
 
 app.get('/api/issues', authenticate, (req: any, res) => {
+  // ORDER BY has to stay last — appending a WHERE after it is a syntax error.
   const baseQuery = `
     SELECT i.*, e.name AS equipmentName
     FROM issues i
     LEFT JOIN equipment e ON e.id = i.equipmentId
-    ORDER BY i.createdAt DESC
   `;
+  const orderBy = ' ORDER BY i.createdAt DESC';
 
   if (req.user.role === 'admin') {
-    const issues = db.prepare(baseQuery).all();
+    const issues = db.prepare(baseQuery + orderBy).all();
     return res.json(issues);
   }
 
-  const issues = db.prepare(`${baseQuery} WHERE i.reportedByRollNumber = ?`).all(req.user.rollNumber);
+  const issues = db
+    .prepare(`${baseQuery} WHERE i.reportedByRollNumber = ?${orderBy}`)
+    .all(req.user.rollNumber);
   res.json(issues);
 });
 

@@ -9,6 +9,10 @@ dist
 .env.*
 !.env.example
 
+# sqlite runtime artifacts — regenerated on every run, pure churn in diffs
+server/data/*.db-shm
+server/data/*.db-wal
+
 # logs
 *.log
 npm-debug.log*

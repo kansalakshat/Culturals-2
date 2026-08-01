@@ -7,7 +7,7 @@ import {
   HALL_OF_FAME,
   UPCOMING_EVENTS,
 } from "../data";
-import heroImg from "../assets/figma/hero.png";
+import heroImg from "../assets/figma/hero.webp";
 import gsFrame from "../assets/figma/gs-frame.png";
 
 const fadeUp = {
