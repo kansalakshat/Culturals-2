@@ -80,12 +80,6 @@
   .animate-marquee { animation: marquee 30s linear infinite; }
   .animate-marquee:hover { animation-play-state: paused; }
 
-  /* OUR CORE: ring revolves, cards counter-rotate to stay upright.
-     Both MUST share the same duration or cards will tilt. */
-  @keyframes revolve { to { transform: rotate(360deg); } }
-  .animate-revolve { animation: revolve 60s linear infinite; }
-  .animate-revolve-rev { animation: revolve 60s linear infinite reverse; }
-
   /* HALL OF FAME: photos travel a circle but stay upright (offset-rotate 0). */
   @keyframes hof-orbit { to { offset-distance: 100%; } }
   .hof-orbit {

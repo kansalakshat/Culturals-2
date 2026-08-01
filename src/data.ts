@@ -1,126 +1,138 @@
-import gensecImg from "./assets/council/gensec.png"
-import medheadImg from "./assets/council/mediahead.png"
-import interiitsecImg from "./assets/council/interiitsec.png"
-import designxCoord from "./assets/council/designx.png"
-import drishyaCoord from "./assets/council/drishya.png"
-import quizCoord from "./assets/council/quizzotica.png"
-import tpsCoord from "./assets/council/TPS.png"
-import swaraCoord from "./assets/council/swara.png"
-import beatCoord from "./assets/council/beathackers.png"
-import renCoord from "./assets/council/renaissance.png"
-import goalssec1 from "./assets/council/GOALS1.png"
-import goalssec2 from "./assets/council/GOALS2.png"
-import demoImg from "./assets/gallery/demo.png"
-import smitImg from "./assets/council/prevgensec.png"
-import rishImg from "./assets/council/oldgensec.png"
+import gensecImg from "./assets/council/gensec.webp"
+import medheadImg from "./assets/council/mediahead.webp"
+import interiitsecImg from "./assets/council/interiitsec.webp"
+import designxCoord from "./assets/council/designx.webp"
+import drishyaCoord from "./assets/council/drishya.webp"
+import quizCoord from "./assets/council/quizzotica.webp"
+import tpsCoord from "./assets/council/TPS.webp"
+import swaraCoord from "./assets/council/swara.webp"
+import beatCoord from "./assets/council/beathackers.webp"
+import renCoord from "./assets/council/renaissance.webp"
+import goalssec1 from "./assets/council/GOALS1.webp"
+import goalssec2 from "./assets/council/GOALS2.webp"
+import demoImg from "./assets/gallery/demo.webp"
+import smitImg from "./assets/council/prevgensec.webp"
+import rishImg from "./assets/council/oldgensec.webp"
 
 //if profile pic not available
-import profileImg from "./assets/gallery/profile.png"
+import profileImg from "./assets/gallery/profile.webp"
 
 // GLOBAL EVENTS IMAGES
-import cultscapeImg from "./assets/gallery/cultscape.png";
-import batchvideoImg from "./assets/gallery/batchvideo.png";
-import photoshootImg from "./assets/gallery/photoshoot.png";
-import anveshanimprov from "./assets/clubs/drishya/anveshan/improv.png"
+import cultscapeImg from "./assets/gallery/cultscape.webp";
+import batchvideoImg from "./assets/gallery/batchvideo.webp";
+import photoshootImg from "./assets/gallery/photoshoot.webp";
+import anveshanimprov from "./assets/clubs/drishya/anveshan/improv.webp"
 
-import designxLogo from "./assets/logos/designx.png"
-import quizLogo from "./assets/logos/quizzotica.png"
-import swaraLogo from "./assets/logos/swara.png"
-import beatLogo from "./assets/logos/beathackers.png"
-import renLogo from "./assets/logos/renaissance.png"
+import designxLogo from "./assets/logos/designx.webp"
+import quizLogo from "./assets/logos/quizzotica.webp"
+import swaraLogo from "./assets/logos/swara.webp"
+import beatLogo from "./assets/logos/beathackers.webp"
+import renLogo from "./assets/logos/renaissance.webp"
 import fpsLogo from "./assets/logos/fps.png"
-import goalsLogo from "./assets/logos/goals.png"
-import tpsLogo from "./assets/logos/tps.png"
+import goalsLogo from "./assets/logos/goals.webp"
+import tpsLogo from "./assets/logos/tps.webp"
 
 // PREV COUNCIL IMAGES
-import beathackersImg from "./assets/council/prev/beathackers.jpg";
-import drishyaImg from "./assets/council/prev/drishya.png";
-import fps1Img from "./assets/council/prev/fps1.jpg";
-import fps2Img from "./assets/council/prev/fps2.jpg";
-import goals1Img from "./assets/council/prev/goals1.png";
-import goals2Img from "./assets/council/prev/goals2.jpg";
-import quizzoticaImg from "./assets/council/prev/quizzotica.jpg";
-import renaissanceImg from "./assets/council/prev/renaissance.jpg";
-import swaraImg from "./assets/council/prev/swara.jpg";
-import tpsImg from "./assets/council/prev/tps.jpg";
-import designxImg from "./assets/council/prev/designx.png";
+import beathackersImg from "./assets/council/prev/beathackers.webp";
+import drishyaImg from "./assets/council/prev/drishya.webp";
+import fps1Img from "./assets/council/prev/fps1.webp";
+import fps2Img from "./assets/council/prev/fps2.webp";
+import goals1Img from "./assets/council/prev/goals1.webp";
+import goals2Img from "./assets/council/prev/goals2.webp";
+import quizzoticaImg from "./assets/council/prev/quizzotica.webp";
+import renaissanceImg from "./assets/council/prev/renaissance.webp";
+import swaraImg from "./assets/council/prev/swara.webp";
+import tpsImg from "./assets/council/prev/tps.webp";
+import designxImg from "./assets/council/prev/designx.webp";
 
 // ---------------- ANVESHAN (dxa_) ----------------
-import dxa1 from "./assets/clubs/designx/anveshan/dxa1.png";
-import dxa2 from "./assets/clubs/designx/anveshan/dxa2.png";
-import dxa3 from "./assets/clubs/designx/anveshan/dxa3.png";
-import dxa5 from "./assets/clubs/designx/anveshan/dxa5.png";
+import dxa1 from "./assets/clubs/designx/anveshan/dxa1.webp";
+import dxa2 from "./assets/clubs/designx/anveshan/dxa2.webp";
+import dxa3 from "./assets/clubs/designx/anveshan/dxa3.webp";
+import dxa5 from "./assets/clubs/designx/anveshan/dxa5.webp";
 
 // ---------------- INTER IIT ----------------
-import dxInterDemo from "./assets/clubs/designx/inter-iit/demo.png";
-import dxii1 from "./assets/clubs/designx/inter-iit/ii1.png";
-import dxii2 from "./assets/clubs/designx/inter-iit/iit2.png";
+import dxInterDemo from "./assets/clubs/designx/inter-iit/demo.webp";
+import dxii1 from "./assets/clubs/designx/inter-iit/ii1.webp";
+import dxii2 from "./assets/clubs/designx/inter-iit/iit2.webp";
 
 // ---------------- MERAZ ----------------
-import dxdf1 from "./assets/clubs/designx/meraz/dxdf1.png";
-import dxdf2 from "./assets/clubs/designx/meraz/dxdf2.png";
+import dxdf1 from "./assets/clubs/designx/meraz/dxdf1.webp";
+import dxdf2 from "./assets/clubs/designx/meraz/dxdf2.webp";
 
 // ---------------- OTHER ----------------
-import dxbound1 from "./assets/clubs/designx/other/dxbound.png";
-import dxbound2 from "./assets/clubs/designx/other/dxbound2.png";
+import dxbound1 from "./assets/clubs/designx/other/dxbound.webp";
+import dxbound2 from "./assets/clubs/designx/other/dxbound2.webp";
 
-import dxi1 from "./assets/clubs/designx/other/dxi1.png";
-import dxi2 from "./assets/clubs/designx/other/dxi2.png";
+import dxi1 from "./assets/clubs/designx/other/dxi1.webp";
+import dxi2 from "./assets/clubs/designx/other/dxi2.webp";
 
-import dxpw1 from "./assets/clubs/designx/other/dxpw1.png";
-import dxpw2 from "./assets/clubs/designx/other/dxpw2.png";
-import dxpw3 from "./assets/clubs/designx/other/dxpw3.png";
+import dxpw1 from "./assets/clubs/designx/other/dxpw1.webp";
+import dxpw2 from "./assets/clubs/designx/other/dxpw2.webp";
+import dxpw3 from "./assets/clubs/designx/other/dxpw3.webp";
 
 // ---------------- MEMORIES (MAIN GALLERY) ----------------
-import mem1 from "./assets/clubs/designx/other/mem1.png";
-import mem2 from "./assets/clubs/designx/other/mem2.png";
-import mem3 from "./assets/clubs/designx/other/mem3.png";
-import drishyaCover from "./assets/clubs/drishya/cover.png"
-import designxCover from "./assets/clubs/designx/cover.png"
-import quizCover from "./assets/clubs/quizzotica/cover.png"
-import swaraCover from "./assets/clubs/swara/cover.png"
-import beatCover from "./assets/clubs/beathackers/cover.png"
-import renCover from "./assets/clubs/renaissance/cover.png"
-import goalsCover from "./assets/clubs/goals/cover.png"
-import fpsCover from "./assets/clubs/fps/cover.png"
-import tpsCover from "./assets/clubs/tps/cover.png"
-import fpssec from "./assets/council/FPS.png"
-import aditiContributor from "./assets/contributors/aditi.png";
-import rohitContributor from "./assets/contributors/rohit.png";
-import snehaContributor from "./assets/contributors/sneha.png";
+import mem1 from "./assets/clubs/designx/other/mem1.webp";
+import mem2 from "./assets/clubs/designx/other/mem2.webp";
+import mem3 from "./assets/clubs/designx/other/mem3.webp";
+import drishyaCover from "./assets/clubs/drishya/cover.webp"
+import designxCover from "./assets/clubs/designx/cover.webp"
+import quizCover from "./assets/clubs/quizzotica/cover.webp"
+import swaraCover from "./assets/clubs/swara/cover.webp"
+import beatCover from "./assets/clubs/beathackers/cover.webp"
+import renCover from "./assets/clubs/renaissance/cover.webp"
+import goalsCover from "./assets/clubs/goals/cover.webp"
+import fpsCover from "./assets/clubs/fps/cover.webp"
+import tpsCover from "./assets/clubs/tps/cover.webp"
+import fpssec from "./assets/council/FPS.webp"
+
+// Core-team photos from the shared drive, one folder per club. Globbed rather
+// than imported one-by-one so dropping a new file in just works.
+// ponytail: unknown filename silently falls back to the placeholder; if that
+// ever hides a real typo, drop the ?? and let it render broken instead.
+const coreImgs = import.meta.glob("./assets/clubs/*/core/*", {
+  eager: true,
+  import: "default",
+}) as Record<string, string>;
+
+const core = (club: string, file: string): string =>
+  coreImgs[`./assets/clubs/${club}/core/${file}`] ?? profileImg;
+import aditiContributor from "./assets/contributors/aditi.webp";
+import rohitContributor from "./assets/contributors/rohit.webp";
+import snehaContributor from "./assets/contributors/sneha.webp";
 
 // inter-iit
 // INTER IIT
-import tpsinter1 from "./assets/clubs/tps/inter-iit/event1.png";
-import tpsinter2 from "./assets/clubs/tps/inter-iit/event2.png";
-import tpsinter3 from "./assets/clubs/tps/inter-iit/demo1.png";
+import tpsinter1 from "./assets/clubs/tps/inter-iit/event1.webp";
+import tpsinter2 from "./assets/clubs/tps/inter-iit/event2.webp";
+import tpsinter3 from "./assets/clubs/tps/inter-iit/demo1.webp";
 
 // MERAZ
-import tpsmeraz1 from "./assets/clubs/tps/meraz/event1.png";
+import tpsmeraz1 from "./assets/clubs/tps/meraz/event1.webp";
 
 // OTHER EVENTS
-import tpsother1 from "./assets/clubs/tps/other/event1.png";
-import tpsother2 from "./assets/clubs/tps/other/event2.png";
-import tpsother3 from "./assets/clubs/tps/other/event3.png";
-import songCover from "./assets/spotlight/songcover.png";
-import artworkSpotlight from "./assets/spotlight/artwork.png";
+import tpsother1 from "./assets/clubs/tps/other/event1.webp";
+import tpsother2 from "./assets/clubs/tps/other/event2.webp";
+import tpsother3 from "./assets/clubs/tps/other/event3.webp";
+import songCover from "./assets/spotlight/songcover.webp";
+import artworkSpotlight from "./assets/spotlight/artwork.webp";
 
-import auditionImg from "./assets/clubs/drishya/audition.png"
+import auditionImg from "./assets/clubs/drishya/audition.webp"
 
-import drishyaMain from "./assets/clubs/drishya/main.jpg"
-import drishyaMain2 from "./assets/clubs/drishya/main2.png"
+import drishyaMain from "./assets/clubs/drishya/main.webp"
+import drishyaMain2 from "./assets/clubs/drishya/main2.webp"
 
-import maheshImg from "./assets/clubs/drishya/mahesh.png"
-import gouravImg from "./assets/clubs/drishya/gourav.jpg"
-import jayasuryaImg from "./assets/clubs/drishya/jayasurya.jpeg"
+import maheshImg from "./assets/clubs/drishya/mahesh.webp"
+import gouravImg from "./assets/clubs/drishya/gourav.webp"
+import jayasuryaImg from "./assets/clubs/drishya/jayasurya.webp"
 import khushagraImg from "./assets/clubs/drishya/khushagra.jpeg"
-import parinithaImg from "./assets/clubs/drishya/parinitha.jpeg"
-import rohanImg from "./assets/clubs/drishya/rohan.jpeg"
-import namanImg from "./assets/clubs/drishya/naman.jpeg"
+import parinithaImg from "./assets/clubs/drishya/parinitha.webp"
+import rohanImg from "./assets/clubs/drishya/rohan.webp"
+import namanImg from "./assets/clubs/drishya/naman.webp"
 
 
 
-import drishyaLogo from "./assets/logos/drishya.png";
+import drishyaLogo from "./assets/logos/drishya.webp";
 
 
 /* ---------------- DRISHYA EVENT IMAGES ---------------- */
@@ -131,74 +143,74 @@ const swaraGalleryImages = Object.values(
   })
 ) as string[];
 // Inter IIT
-import stageplay1 from "./assets/clubs/drishya/inter-iit/stageplay1.jpeg"
-import stageplay2 from "./assets/clubs/drishya/inter-iit/stageplay2.jpeg"
-import stageplay3 from "./assets/clubs/drishya/inter-iit/stageplay3.jpeg"
+import stageplay1 from "./assets/clubs/drishya/inter-iit/stageplay1.webp"
+import stageplay2 from "./assets/clubs/drishya/inter-iit/stageplay2.webp"
+import stageplay3 from "./assets/clubs/drishya/inter-iit/stageplay3.webp"
 
-import mime1 from "./assets/clubs/drishya/inter-iit/mime1.jpeg"
-import mime2 from "./assets/clubs/drishya/inter-iit/mime2.jpeg"
-import mime3 from "./assets/clubs/drishya/inter-iit/mime3.png"
-import mime5 from "./assets/clubs/drishya/ciao/mime5.png"
-import mime6 from "./assets/clubs/drishya/inter-iit/mime6.png"
-import nukkad1 from "./assets/clubs/drishya/inter-iit/nukkad1.png"
-import nukkad2 from "./assets/clubs/drishya/inter-iit/nukkad2.png"
+import mime1 from "./assets/clubs/drishya/inter-iit/mime1.webp"
+import mime2 from "./assets/clubs/drishya/inter-iit/mime2.webp"
+import mime3 from "./assets/clubs/drishya/inter-iit/mime3.webp"
+import mime5 from "./assets/clubs/drishya/ciao/mime5.webp"
+import mime6 from "./assets/clubs/drishya/inter-iit/mime6.webp"
+import nukkad1 from "./assets/clubs/drishya/inter-iit/nukkad1.webp"
+import nukkad2 from "./assets/clubs/drishya/inter-iit/nukkad2.webp"
 
 // Meraz
-import murder1 from "./assets/clubs/drishya/meraz/murder1.png"
-import murder2 from "./assets/clubs/drishya/meraz/murder2.png"
-import murder3 from "./assets/clubs/drishya/meraz/murder3.png"
-import monoact1 from "./assets/clubs/drishya/inter-iit/monoact.png"
-import mime4 from "./assets/clubs/drishya/ciao/mime4.png"
+import murder1 from "./assets/clubs/drishya/meraz/murder1.webp"
+import murder2 from "./assets/clubs/drishya/meraz/murder2.webp"
+import murder3 from "./assets/clubs/drishya/meraz/murder3.webp"
+import monoact1 from "./assets/clubs/drishya/inter-iit/monoact.webp"
+import mime4 from "./assets/clubs/drishya/ciao/mime4.webp"
 
 
-import remalyaImg from "./assets/clubs/beathackers/remalya.png"
-import dheerajImg from "./assets/clubs/beathackers/dheeraj.png"
-import anushkaImg from "./assets/clubs/beathackers/anushka.png"
-import bhumiImg from "./assets/clubs/beathackers/bhumi.png"
-import satwikaImg from "./assets/clubs/beathackers/satwika.png"
+import remalyaImg from "./assets/clubs/beathackers/remalya.webp"
+import dheerajImg from "./assets/clubs/beathackers/dheeraj.webp"
+import anushkaImg from "./assets/clubs/beathackers/anushka.webp"
+import bhumiImg from "./assets/clubs/beathackers/bhumi.webp"
+import satwikaImg from "./assets/clubs/beathackers/satwika.webp"
 
-import swaraMain from "./assets/clubs/swara/swaramain.png"
-import swaraMain2 from "./assets/clubs/swara/swaramain2.png"
-import fpsMain from "./assets/clubs/fps/fpsmain.png"
-import fpsMain2 from "./assets/clubs/fps/fpsmain2.png"
-import beatMain from "./assets/clubs/beathackers/beatmain.png"
-import beatMain2 from "./assets/clubs/beathackers/beatmain2.png"
-import goalsMain from "./assets/clubs/goals/goalsmain.png"
-import goalsMain2 from "./assets/clubs/goals/goalsmain2.png"
-import tpsMain from "./assets/clubs/tps/tpsmain.png"
-import tpsMain2 from "./assets/clubs/tps/tpsmain2.png"
+import swaraMain from "./assets/clubs/swara/swaramain.webp"
+import swaraMain2 from "./assets/clubs/swara/swaramain2.webp"
+import fpsMain from "./assets/clubs/fps/fpsmain.webp"
+import fpsMain2 from "./assets/clubs/fps/fpsmain2.webp"
+import beatMain from "./assets/clubs/beathackers/beatmain.webp"
+import beatMain2 from "./assets/clubs/beathackers/beatmain2.webp"
+import goalsMain from "./assets/clubs/goals/goalsmain.webp"
+import goalsMain2 from "./assets/clubs/goals/goalsmain2.webp"
+import tpsMain from "./assets/clubs/tps/tpsmain.webp"
+import tpsMain2 from "./assets/clubs/tps/tpsmain2.webp"
 
-import renMain from "./assets/clubs/renaissance/renmain.png"
-import renMain2 from "./assets/clubs/renaissance/renmain2.png"
-import designxMain from "./assets/clubs/designx/designxmain.png"
-import designxMain2 from "./assets/clubs/designx/designxmain2.png"
-import quizMain from "./assets/clubs/quizzotica/quizmain.png"
-import quizMain2 from "./assets/clubs/quizzotica/quizmain2.png"
-
-
-import sourabhImg from "./assets/clubs/swara/sourabh.png"
-import kinshukImg from "./assets/clubs/swara/kinshuk.png"
-import hamsikaImg from "./assets/clubs/swara/hamsika.png"
-import manjotMusicImg from "./assets/clubs/swara/manjot.png"
-import sarthakImg from "./assets/clubs/swara/sarthak.png"
-import chaitraliImg from "./assets/clubs/swara/chaitrali.png"
-import abhigyanImg from "./assets/clubs/swara/abhigyan.png"
+import renMain from "./assets/clubs/renaissance/renmain.webp"
+import renMain2 from "./assets/clubs/renaissance/renmain2.webp"
+import designxMain from "./assets/clubs/designx/designxmain.webp"
+import designxMain2 from "./assets/clubs/designx/designxmain2.webp"
+import quizMain from "./assets/clubs/quizzotica/quizmain.webp"
+import quizMain2 from "./assets/clubs/quizzotica/quizmain2.webp"
 
 
+import sourabhImg from "./assets/clubs/swara/sourabh.webp"
+import kinshukImg from "./assets/clubs/swara/kinshuk.webp"
+import hamsikaImg from "./assets/clubs/swara/hamsika.webp"
+import manjotMusicImg from "./assets/clubs/swara/manjot.webp"
+import sarthakImg from "./assets/clubs/swara/sarthak.webp"
+import chaitraliImg from "./assets/clubs/swara/chaitrali.webp"
+import abhigyanImg from "./assets/clubs/swara/abhigyan.webp"
 
-import vinayakImg from "./assets/clubs/fps/vinayak.png"
-import harinathImg from "./assets/clubs/fps/harinath.png"
-import khushagraFpsImg from "./assets/clubs/fps/khushagra.png"
 
 
-import utkarshImg from "./assets/clubs/goals/utkarsh.png"
-import kanishkaImg from "./assets/clubs/goals/kanishka.png"
-import sakshiImg from "./assets/clubs/goals/sakshi.png"
-import poojaImg from "./assets/clubs/goals/pooja.png"
-import ankanImg from "./assets/clubs/goals/ankan.png"
-import varshithaImg from "./assets/clubs/goals/varshitha.png"
-import madanImg from "./assets/clubs/goals/madan.png"
-import kushagraImg from "./assets/clubs/goals/kushagra.png"
+import vinayakImg from "./assets/clubs/fps/vinayak.webp"
+import harinathImg from "./assets/clubs/fps/harinath.webp"
+import khushagraFpsImg from "./assets/clubs/fps/khushagra.webp"
+
+
+import utkarshImg from "./assets/clubs/goals/utkarsh.webp"
+import kanishkaImg from "./assets/clubs/goals/kanishka.webp"
+import sakshiImg from "./assets/clubs/goals/sakshi.webp"
+import poojaImg from "./assets/clubs/goals/pooja.webp"
+import ankanImg from "./assets/clubs/goals/ankan.webp"
+import varshithaImg from "./assets/clubs/goals/varshitha.webp"
+import madanImg from "./assets/clubs/goals/madan.webp"
+import kushagraImg from "./assets/clubs/goals/kushagra.webp"
 
 
 /* ========================= */
@@ -277,10 +289,10 @@ export const WEEKLY_CHALLENGE = {
   deadline: "Sunday 11:59 PM"
 };
 // Anveshan
-import anveshanSkit from "./assets/clubs/drishya/anveshan/skit.png"
+import anveshanSkit from "./assets/clubs/drishya/anveshan/skit.webp"
 
 // CIAO
-import ciaoSkit from "./assets/clubs/drishya/ciao/skit.png"
+import ciaoSkit from "./assets/clubs/drishya/ciao/skit.webp"
 export interface Event {
   id: string;
   title: string;
@@ -371,127 +383,185 @@ export interface CouncilYear {
   members: CouncilMember[];
 }
 export const CURRENT_COUNCIL: { genSec: CouncilMember, coordinators: CouncilMember[], societySecretaries: CouncilMember[] } = {
+  // No photo in the drive yet — left blank on purpose.
   genSec: {
-    name: 'Lakshay Gupta',
+    name: '',
     role: 'General Secretary',
-    image: gensecImg,
-    instagram: "https://instagram.com/placeholder",
-    email: "mailto:placeholder@iitbhilai.ac.in"
+    image: profileImg
   },
 
   coordinators: [
+    // No photo in the drive yet — left blank on purpose.
     {
-      name: 'Rohit Raghuvanshi',
+      name: '',
       role: 'Media Head',
-      image: medheadImg,
-      // club: 'fps',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: profileImg
     },
     {
-      name: 'Aditya Yadav',
+      name: '',
       role: 'Inter-IIT Secretary',
-      image: interiitsecImg,
-      // club: 'fps',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: profileImg
     },
     {
-      name: 'Kabeer More',
+      name: '',
       role: 'DesignX Coordinator',
-      image: designxCoord,
-      club: 'designx',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: profileImg,
+      club: 'designx'
     },
-
     {
-      name: 'Mahesh',
-      role: 'Drishya Coordinator',
-      image: drishyaCoord,
-      club: 'drishya',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
-    },
-
-    {
-      name: 'Arya Shadangule',
-      role: 'Quizzotica Coordinator',
-      image: quizCoord,
-      club: 'quizzotica',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
-    },
-
-    {
-      name: 'Chaitainya Kumar Ranga',
-      role: 'TPS Coordinator',
-      image: tpsCoord,
-      club: 'tps',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
-    },
-
-    {
-      name: 'Sourabh Kumar',
+      name: '',
       role: 'Swara Coordinator',
-      image: swaraCoord,
-      club: 'swara',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: profileImg,
+      club: 'swara'
     },
 
     {
-      name: 'Swarnadip Kar',
+      name: 'Nikhila Royal',
+      role: 'Drishya Coordinator',
+      image: core('drishya', 'nikhila-royal---coordinator.webp'),
+      club: 'drishya'
+    },
+
+    {
+      name: 'Ishan Chatterjee',
+      role: 'Quizzotica Coordinator',
+      image: core('quizzotica', 'coordinator-ishan-chatterjee.webp'),
+      club: 'quizzotica'
+    },
+
+    {
+      name: 'Bharath',
+      role: 'TPS Coordinator',
+      image: core('tps', 'tps-coordinator-bharath.webp'),
+      club: 'tps'
+    },
+
+    {
+      name: 'Nagulapalli Dheeraj',
       role: 'Beathackers Coordinator',
-      image: beatCoord,
-      club: 'beathackers',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: core('beathackers', 'nagulapalli-dheeraj-coordinator.webp'),
+      club: 'beathackers'
     },
 
     {
-      name: 'Nagineni Thanmaie',
+      name: 'Jalaj',
       role: 'Renaissance Coordinator',
-      image: renCoord,
-      club: 'renaissance',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: core('renaissance', 'jalaj-coordinator.webp'),
+      club: 'renaissance'
     }
   ],
 
   societySecretaries: [
     {
-      name: 'Kanishka Yadav',
+      name: 'Vidit',
       role: 'GOALS Secretary',
-      image: goalssec1,
-      club: 'goals',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      image: core('goals', 'vidit-secy.webp'),
+      club: 'goals'
     },
 
     {
-      name: 'Utkarsh Chatterjee',
-      role: 'GOALS Secretary',
-      image: goalssec2,
-      club: 'goals',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
+      name: 'Rohit Soni',
+      role: 'FPS Secretary',
+      image: core('fps', 'rohit-soni---secretary.webp'),
+      club: 'fps'
     },
 
     {
       name: 'Manjot Singh',
       role: 'FPS Secretary',
-      image: fpssec,
-      club: 'fps',
-      instagram: "https://instagram.com/placeholder",
-      email: "mailto:placeholder@iitbhilai.ac.in"
-    },
-    
+      image: core('fps', 'manjot-singh--secretary.webp'),
+      club: 'fps'
+    }
   ]
 };
 
 export const HALL_OF_FAME: CouncilYear[] = [
+  {
+    year: '2025–26',
+    members: [
+
+      // 🔥 GEN SEC
+      {
+        name: 'Lakshay Gupta',
+        role: 'General Secretary',
+        image: gensecImg
+      },
+
+      // 🔥 COUNCIL
+      {
+        name: 'Rohit Raghuvanshi',
+        role: 'Media Head',
+        image: medheadImg
+      },
+
+      {
+        name: 'Aditya Yadav',
+        role: 'Inter-IIT Secretary',
+        image: interiitsecImg
+      },
+
+      {
+        name: 'Kabeer More',
+        role: 'DesignX Coordinator',
+        image: designxCoord
+      },
+
+      {
+        name: 'Mahesh',
+        role: 'Drishya Coordinator',
+        image: drishyaCoord
+      },
+
+      {
+        name: 'Arya Shadangule',
+        role: 'Quizzotica Coordinator',
+        image: quizCoord
+      },
+
+      {
+        name: 'Chaitainya Kumar Ranga',
+        role: 'TPS Coordinator',
+        image: tpsCoord
+      },
+
+      {
+        name: 'Sourabh Kumar',
+        role: 'Swara Coordinator',
+        image: swaraCoord
+      },
+
+      {
+        name: 'Swarnadip Kar',
+        role: 'Beathackers Coordinator',
+        image: beatCoord
+      },
+
+      {
+        name: 'Nagineni Thanmaie',
+        role: 'Renaissance Coordinator',
+        image: renCoord
+      },
+
+      {
+        name: 'Kanishka Yadav',
+        role: 'GOALS Secretary',
+        image: goalssec1
+      },
+
+      {
+        name: 'Utkarsh Chatterjee',
+        role: 'GOALS Secretary',
+        image: goalssec2
+      },
+
+      {
+        name: 'Manjot Singh',
+        role: 'FPS Secretary',
+        image: fpssec
+      }
+    ]
+  },
+
   {
     year: '2024–25',
     members: [
@@ -609,53 +679,54 @@ export const CLUBS: Club[] = [
     about: 'DesignX is dedicated to exploring the realms of UI/UX, graphic design, and digital illustration. We bridge the gap between aesthetic beauty and functional design.',
     clubMembers: [
       {
-        name: "Kabeer Vijay More",
-        role: "Coordinator",
-        image: profileImg,
-        isCoordinator: true,
-        email: "mailto:kabeerm@iitbhilai.ac.in"
+        name: "Ananya Ashtaputre",
+        role: "Core Member",
+        image: core('designx', 'ananya-ashtaputre.webp')
       },
       {
-        name: "Shivangshu Sharma",
-        role: "Content Head",
-        image: profileImg,
-        email: "mailto:shivangshu@iitbhilai.ac.in"
+        name: "Angela",
+        role: "Core Member",
+        image: core('designx', 'angela.webp')
       },
       {
-        name: "Sunil Naik",
-        role: "Operations Head",
-        image: profileImg,
-        email: "mailto:khethavathn@iitbhilai.ac.in"
+        name: "Divij",
+        role: "Core Member",
+        image: core('designx', 'divij.webp')
       },
       {
-        name: "Amit Patel",
-        role: "Graphic Design Head",
-        image: profileImg,
-        email: "mailto:amitpa@iitbhilai.ac.in"
+        name: "Garvit",
+        role: "Core Member",
+        image: core('designx', 'garvit.webp')
       },
       {
-        name: "Divij Sharma",
-        role: "Motion Graphics Head",
-        image: profileImg,
-        email: "mailto:divijs@iitbhilai.ac.in"
+        name: "Mehul",
+        role: "Core Member",
+        image: core('designx', 'mehul.webp')
       },
       {
-        name: "Parinitha Pulipati",
-        role: "UI/UX Head",
-        image: profileImg,
-        email: "mailto:pulipatipari@iitbhilai.ac.in"
+        name: "Nishita",
+        role: "Core Member",
+        image: core('designx', 'nishita.webp')
       },
       {
-        name: "Himanshu Rane",
-        role: "3D Design Head",
-        image: profileImg,
-        email: "mailto:himanshudr@iitbhilai.ac.in"
+        name: "Parinitha",
+        role: "Core Member",
+        image: core('designx', 'parinitha.webp')
       },
       {
-        name: "V. Varshitha",
-        role: "Media & Outreach Head",
-        image: profileImg,
-        email: "mailto:vadlamuruvk@iitbhilai.ac.in"
+        name: "Shaoni",
+        role: "Core Member",
+        image: core('designx', 'shaoni.webp')
+      },
+      {
+        name: "Sharvari",
+        role: "Core Member",
+        image: core('designx', 'sharvari.webp')
+      },
+      {
+        name: "Siddhi",
+        role: "Core Member",
+        image: core('designx', 'siddhi.webp')
       }
     ],
     upcomingEvents: [
@@ -831,58 +902,40 @@ export const CLUBS: Club[] = [
     about: 'Drishya is the dramatics club of IIT Bhilai. We explore the depths of human emotion and societal narratives through stage plays, street plays, and mime.',
     clubMembers: [
       {
-        name: "Mahesh",
-        role: "Club Coordinator",
-        image: maheshImg,
-        isCoordinator: true,
-        instagram: "https://www.instagram.com/its_mahesh_2710?igsh=MXNueDRmdGZ2bHVtdw==",
-        email: "mailto:mahesh@iitbhilai.ac.in"
+        name: "Nikhila Royal",
+        role: "Coordinator",
+        image: core('drishya', 'nikhila-royal---coordinator.webp'),
+        isCoordinator: true
       },
       {
-        name: "Naman",
+        name: "Aritro",
         role: "Technical Head",
-        image: namanImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
+        image: core('drishya', 'aritro--technical-head.webp')
       },
       {
-        name: "Gourav",
-        role: "Acting Head",
-        image: gouravImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Jayasurya",
-        role: "Writing Head",
-        image: jayasuryaImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Rohan",
-        role: "Content Head",
-        image: rohanImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Parinitha",
+        name: "Atharva Sarwade",
         role: "Production Head",
-        image: parinithaImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
+        image: core('drishya', 'atharva-sarwade--production-head.webp')
       },
-
       {
-        name: "Khushagra",
+        name: "Pranav Gore",
+        role: "Acting Head",
+        image: core('drishya', 'pranav-gore--acting-head.webp')
+      },
+      {
+        name: "Priyanka Bhanarkar",
+        role: "Writing Head",
+        image: core('drishya', 'priyanka-bhanarkar---writing-head.webp')
+      },
+      {
+        name: "Shreyas Sharma",
+        role: "Content Head",
+        image: core('drishya', 'shreyas-sharma--content-head.webp')
+      },
+      {
+        name: "Zohaib Adil",
         role: "PR Head",
-        image: khushagraImg,
-        instagram: "https://instagram.com/mahesh",
-        email: "mailto:mahesh@iitbhilai.ac.in"
+        image: core('drishya', 'zohaib-adil--pr-head.webp')
       }
     ],
     upcomingEvents: [
@@ -1079,15 +1132,42 @@ export const CLUBS: Club[] = [
     },
     about: 'Quizzotica brings together trivia enthusiasts to compete in various formats of quizzing, from general to niche topics.',
     clubMembers: [
-      { name: "Aarya Shadangule", role: "Coordinator", image: profileImg, isCoordinator: true, email: "mailto:aaryas@iitbhilai.ac.in", instagram: "aaryas_13" },
-      { name: "Uday Bhardwaj", role: "Mentor", image: profileImg, email: "mailto:udayb@iitbhilai.ac.in" },
-      { name: "Aditya Rehpade", role: "Design Head", image: profileImg, email: "mailto:adityapr@iitbhilai.ac.in" },
-      { name: "Tancia", role: "Core Member", image: profileImg, email: "mailto:tanciab@iitbhilai.ac.in" },
-      { name: "Agastya Nath", role: "Core Member", image: profileImg, email: "mailto:agastyan@iitbhilai.ac.in" },
-      { name: "Akshat Gupta", role: "Core Member", image: profileImg, email: "mailto:akshatg@iitbhilai.ac.in" },
-      { name: "Ankan Mondal", role: "Core Member", image: profileImg, email: "mailto:ankanm@iitbhilai.ac.in" },
-      { name: "Kinshuk Gupta", role: "Core Member", image: profileImg, email: "mailto:kinshukg@iitbhilai.ac.in" },
-      { name: "Jayant Jaiswal", role: "Core Member", image: profileImg, email: "mailto:jayantj@iitbhilai.ac.in" }
+      {
+        name: "Ishan Chatterjee",
+        role: "Coordinator",
+        image: core('quizzotica', 'coordinator-ishan-chatterjee.webp'),
+        isCoordinator: true
+      },
+      {
+        name: "Dinesh Abhiram",
+        role: "Core Member",
+        image: core('quizzotica', 'core-dinesh-abhiram.webp')
+      },
+      {
+        name: "Evaan Bux",
+        role: "Core Member",
+        image: core('quizzotica', 'core-evaan-bux.webp')
+      },
+      {
+        name: "Raj Dwivedi",
+        role: "Core Member",
+        image: core('quizzotica', 'core-raj-dwivedi.jpg')
+      },
+      {
+        name: "Saanvi Kamble",
+        role: "Core Member",
+        image: core('quizzotica', 'core-saanvi-kamble.webp')
+      },
+      {
+        name: "Sayandeep Das",
+        role: "Core Member",
+        image: core('quizzotica', 'core-sayandeep-das.webp')
+      },
+      {
+        name: "Shubham Asare",
+        role: "Core Member",
+        image: core('quizzotica', 'core-shubham-asare.webp')
+      }
     ],
     upcomingEvents: [
       {
@@ -1134,15 +1214,57 @@ export const CLUBS: Club[] = [
     },
     about: 'TPS is a community of photography enthusiasts capturing the essence of campus life and beyond through the lens.',
     clubMembers: [
-      { name: "Chaitanya Kumar Ranga", role: "Coordinator", image: profileImg, isCoordinator: true, email: "mailto:rangan@iitbhilai.ac.in" },
-      { name: "G Nikhilesh", role: "Core Member", image: profileImg, email: "mailto:gowrabathunin@iitbhilai.ac.in" },
-      { name: "Porumamilla Akash", role: "Core Member", image: profileImg, email: "mailto:porumamillaa@iitbhilai.ac.in" },
-      { name: "Janvijay Singh", role: "Core Member", image: profileImg, email: "mailto:janvijay@iitbhilai.ac.in" },
-      { name: "Kamalesh Swargam", role: "Core Member", image: profileImg, email: "mailto:Kamaleshsw@iitbhilai.ac.in" },
-      { name: "Bharath Kumar R B", role: "Core Member", image: profileImg, email: "mailto:bharathkrb@iitbhilai.ac.in" },
-      { name: "Bajjangi Surya Kumar", role: "Core Member", image: profileImg, email: "mailto:suryakumarb@iitbhilai.ac.in" },
-      { name: "Shreyas Sharma", role: "Core Member", image: profileImg, email: "mailto:ssharma@iitbhilai.ac.in" },
-      { name: "V Manoj Kumar", role: "Core Member", image: profileImg, email: "mailto:vislavathmk@iitbhilai.ac.in" }
+      {
+        name: "Bharath",
+        role: "Coordinator",
+        image: core('tps', 'tps-coordinator-bharath.webp'),
+        isCoordinator: true
+      },
+      {
+        name: "Aarjav",
+        role: "Content Head",
+        image: profileImg
+      },
+      {
+        name: "Arushi Rawat",
+        role: "PR & Outreach Core",
+        image: core('tps', 'arushi-rawat-pr-and-outreach-core.webp')
+      },
+      {
+        name: "Aryan",
+        role: "General Core",
+        image: core('tps', 'aryan-general-core.webp')
+      },
+      {
+        name: "Chandu",
+        role: "Design Core",
+        image: core('tps', 'chandu-design-core.webp')
+      },
+      {
+        name: "Jnaneswar",
+        role: "Design Core",
+        image: core('tps', 'jnaneswar-design-core.webp')
+      },
+      {
+        name: "Keyush",
+        role: "PR & Outreach Core",
+        image: core('tps', 'keyush-pr-and-outreach-core.webp')
+      },
+      {
+        name: "Monika",
+        role: "General Core",
+        image: core('tps', 'monika-general-core.webp')
+      },
+      {
+        name: "Sarthivik",
+        role: "Inventory Core",
+        image: core('tps', 'sarthivik-invetory-core.webp')
+      },
+      {
+        name: "Shalvik",
+        role: "General Core",
+        image: core('tps', 'shalvik-general-core.webp')
+      }
     ],
     upcomingEvents: [
       {
@@ -1295,56 +1417,41 @@ export const CLUBS: Club[] = [
     },
     about: 'Swara is the music club of IIT Bhilai, dedicated to fostering a vibrant musical culture. From classical ragas to modern rock, we celebrate all forms of musical expression.',
     clubMembers: [
-
       {
-        name: "Sourabh Kumar",
-        role: "Club Coordinator",
-        image: sourabhImg,
-        isCoordinator: true
-      },
-
-      {
-        name: "Kinshuk Gupta",
-        role: "Audio & Setup",
-        image: kinshukImg,
-        email: "mailto:kinshukg@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Vanam Hamsika Chandana",
-        role: "General Core",
-        image: hamsikaImg,
-        email: "mailto:vanamhc@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Manjot Singh",
-        role: "Video Editor",
-        image: manjotMusicImg,
-        email: "mailto:manjot@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Sarthak Shrivastava",
+        name: "Anushka",
         role: "Core Member",
-        image: sarthakImg,
-        email: "mailto:sarthakshriva@iitbhilai.ac.in"
+        image: core('swara', 'anushka.webp')
       },
-
       {
-        name: "Chaitrali Zode",
+        name: "Aritro",
         role: "Core Member",
-        image: chaitraliImg,
-        email: "mailto:chaitralipz@iitbhilai.ac.in"
+        image: core('swara', 'aritrooo.webp')
       },
-
       {
-        name: "Abhigyan Sharma",
+        name: "Eshaan",
         role: "Core Member",
-        image: abhigyanImg,
-        email: "mailto:abhigyans@iitbhilai.ac.in"
+        image: core('swara', 'eshaan.webp')
+      },
+      {
+        name: "Ratnabh",
+        role: "Core Member",
+        image: core('swara', 'ratnabh.webp')
+      },
+      {
+        name: "Ronak",
+        role: "Core Member",
+        image: core('swara', 'ronak.webp')
+      },
+      {
+        name: "Samayana",
+        role: "Core Member",
+        image: core('swara', 'samayana.webp')
+      },
+      {
+        name: "Vani",
+        role: "Core Member",
+        image: core('swara', 'vani.webp')
       }
-
     ],
     upcomingEvents: [
       {
@@ -1428,49 +1535,57 @@ export const CLUBS: Club[] = [
     },
     about: 'Beathackers is the dance club of IIT Bhilai. We cover a wide range of styles including hip-hop, contemporary, and Bollywood, focusing on high-energy performances.',
     clubMembers: [
-
       {
-        name: "Swarnadip Kar",
-        role: "Club Coordinator",
-        image: beatCoord,
+        name: "Nagulapalli Dheeraj",
+        role: "Coordinator",
+        image: core('beathackers', 'nagulapalli-dheeraj-coordinator.webp'),
         isCoordinator: true
       },
-
       {
-        name: "Remalya G",
-        role: "Choreography Team",
-        image: remalyaImg,
-        instagram: "https://instagram.com/i_remalya"
+        name: "Adwaith",
+        role: "Choreography",
+        image: core('beathackers', 'adwaith-choreography.jpg')
       },
-
       {
-        name: "N. Dheeraj",
-        role: "Management Team",
-        image: dheerajImg,
-        instagram: "https://instagram.com/dheeru__2008"
+        name: "Anjana Padhy",
+        role: "Social Media & PR",
+        image: core('beathackers', 'anjana-padhy-socialmedia&pr.webp')
       },
-
       {
-        name: "Anushka Gawande",
-        role: "Management Team",
-        image: anushkaImg,
-        instagram: "https://instagram.com/anushka_gawande_1"
+        name: "Arpita Gupta",
+        role: "Choreography",
+        image: core('beathackers', 'arpita-gupta-choreography.webp')
       },
-
       {
-        name: "Bhumi Tapdiya",
-        role: "Choreography Team",
-        image: bhumiImg,
-        instagram: "https://instagram.com/bhumitapdiya"
+        name: "Kavya Sudha",
+        role: "Management",
+        image: core('beathackers', 'kavya-sudha-management.webp')
       },
-
       {
-        name: "Lanka Devi Satwika",
-        role: "Management Team",
-        image: satwikaImg,
-        instagram: "https://instagram.com/satwika_369"
+        name: "Saanvi Kamble",
+        role: "Social Media & PR",
+        image: core('beathackers', 'saanvi-kamble-socialmedia&pr.webp')
+      },
+      {
+        name: "Samayana",
+        role: "Management",
+        image: core('beathackers', 'samayana-management.webp')
+      },
+      {
+        name: "Sharvari Bhute",
+        role: "Content Head",
+        image: core('beathackers', 'sharvari-bhute-contenthead.webp')
+      },
+      {
+        name: "Shivangi",
+        role: "Management",
+        image: core('beathackers', 'shivangi-management.webp')
+      },
+      {
+        name: "Sumedha",
+        role: "Choreography",
+        image: core('beathackers', 'sumedha-choreography.webp')
       }
-
     ],
     upcomingEvents: [
       {
@@ -1522,16 +1637,52 @@ export const CLUBS: Club[] = [
     },
     about: 'Renaissance is the fine arts club of IIT Bhilai. From traditional painting to digital art, we provide a platform for artists to express their creativity and hone their skills.',
     clubMembers: [
-      { name: "Nagineni Thanmaie", role: "Coordinator", image: profileImg, isCoordinator: true, email: "mailto:naginenitha@iitbhilai.ac.in", instagram: "thanmaie_nagineni" },
-      { name: "Himani Jain", role: "Content Head", image: profileImg, email: "mailto:himani@iitbhilai.ac.in" },
-      { name: "Vankayalapati Jessy", role: "Core Member", image: profileImg, email: "mailto:vjessy@iitbhilai.ac.in" },
-      { name: "Juluru Nihal", role: "Inventory Incharge", image: profileImg, email: "mailto:julurun@iitbhilai.ac.in" },
-      { name: "Pari Srujan", role: "Core Member", image: profileImg, email: "mailto:patisr@iitbhilai.ac.in" },
-      { name: "Asmita Bhattacharya", role: "Core Member", image: profileImg, email: "mailto:asmitab@iitbhilai.ac.in" },
-      { name: "Malraju Srinayana", role: "Social Media Handler", image: profileImg, email: "mailto:malrajusrin@iitbhilai.ac.in" },
-      { name: "Krishal Sukdeve", role: "Core Member", image: profileImg, email: "mailto:krishalsu@iitbhilai.ac.in" },
-      { name: "Devanshu Sabharwal", role: "Core Member", image: profileImg, email: "mailto:devanshusabh@iitbhilai.ac.in" },
-      { name: "Gitika Bansal", role: "Core Member", image: profileImg, email: "mailto:gitikab@iitbhilai.ac.in" }
+      {
+        name: "Jalaj",
+        role: "Coordinator",
+        image: core('renaissance', 'jalaj-coordinator.webp'),
+        isCoordinator: true
+      },
+      {
+        name: "Angela Mary Raynil",
+        role: "General Core",
+        image: core('renaissance', 'angela-mary-raynil-general-core.webp')
+      },
+      {
+        name: "Anubhav Narvariya",
+        role: "General Core",
+        image: core('renaissance', 'anubhav-narvariya-general-core.webp')
+      },
+      {
+        name: "Nitisha Deshmukh",
+        role: "Social Media Head",
+        image: core('renaissance', 'nitisha-deshmukh-social-media-head.webp')
+      },
+      {
+        name: "Pandu Harshitha",
+        role: "Content Head",
+        image: core('renaissance', 'pandu-harshitha-content-head.webp')
+      },
+      {
+        name: "Sharvari Bhute",
+        role: "PR Head",
+        image: core('renaissance', 'sharvari-bhute-pr-head.webp')
+      },
+      {
+        name: "Vaibhav Khatri",
+        role: "Inventory Incharge",
+        image: core('renaissance', 'vaibhav-khatri-inventory-incharge.webp')
+      },
+      {
+        name: "Vani Lakshmi K",
+        role: "General Core",
+        image: core('renaissance', 'vani-lakshmi-k-general-core.webp')
+      },
+      {
+        name: "Vini Sharma",
+        role: "General Core",
+        image: core('renaissance', 'vini-sharma-general-core.webp')
+      }
     ],
     upcomingEvents: [
       {
@@ -1582,33 +1733,43 @@ export const CLUBS: Club[] = [
     },
     about: 'FPS focuses on filmmaking, cinematography, and post-production, providing students with the tools and knowledge to create compelling visual stories.',
     clubMembers: [
-
+      {
+        name: "Rohit Soni",
+        role: "Secretary",
+        image: core('fps', 'rohit-soni---secretary.webp'),
+        isCoordinator: true
+      },
       {
         name: "Manjot Singh",
         role: "Secretary",
-        image: manjotMusicImg,
-        instagram: "https://instagram.com/manjot.mp4",
+        image: core('fps', 'manjot-singh--secretary.webp'),
         isCoordinator: true
       },
-
       {
-        name: "Vinayak Singh",
-        role: "Pre-Production Head",
-        image: vinayakImg
-      },
-
-      {
-        name: "Harinath KR",
+        name: "Aryan Jorwal",
         role: "Production Head",
-        image: harinathImg
+        image: core('fps', 'aryan-jorwal---production-head.webp')
       },
-
       {
-        name: "Khushagra Barfa",
+        name: "Jaydeep Paul",
         role: "Media Head",
-        image: khushagraFpsImg
+        image: core('fps', 'jaydeep-paul---media-head.webp')
+      },
+      {
+        name: "Monika",
+        role: "PR Head",
+        image: core('fps', 'monika---pr-head.webp')
+      },
+      {
+        name: "Sathvik Manne",
+        role: "Post Production Head",
+        image: core('fps', 'sathvik-manne---post-production-head.webp')
+      },
+      {
+        name: "Soham Adhia",
+        role: "Post Production Head",
+        image: core('fps', 'soham-adhia---post-production-head.webp')
       }
-
     ],
     upcomingEvents: [
       {
@@ -1677,70 +1838,37 @@ export const CLUBS: Club[] = [
     },
     about: 'GOALS is the literary and oratory society of IIT Bhilai, fostering skills in public speaking, creative writing, and debating.',
     clubMembers: [
-
       {
-        name: "Utkarsh Chatterjee",
+        name: "Vidit",
         role: "Secretary",
-        image: utkarshImg,
-        email: "mailto:utkarshchatt@iitbhilai.ac.in",
-        instagram: "https://instagram.com/utkchatterjee",
+        image: core('goals', 'vidit-secy.webp'),
         isCoordinator: true
       },
-
       {
-        name: "Kanishka Yadav",
-        role: "Secretary",
-        image: kanishkaImg,
-        email: "mailto:kanishka@iitbhilai.ac.in",
-        instagram: "https://instagram.com/kanishka_y1210",
-        isCoordinator: true
+        name: "Arpit",
+        role: "Core Member",
+        image: core('goals', 'arpit.webp')
       },
-
       {
-        name: "Sakshi Srivastava",
-        role: "Outreach Core",
-        image: sakshiImg,
-        email: "mailto:sakshis@iitbhilai.ac.in"
+        name: "Aryaveer",
+        role: "Core Member",
+        image: core('goals', 'aryaveer.webp')
       },
-
       {
-        name: "Pooja Dange",
-        role: "LitSoc Head (English)",
-        image: poojaImg,
-        email: "mailto:dangeps@iitbhilai.ac.in",
-        instagram: "https://instagram.com/poojadange1364"
+        name: "Mehul",
+        role: "Core Member",
+        image: core('goals', 'mehul.webp')
       },
-
       {
-        name: "Ankan Mondal",
-        role: "Designing Head",
-        image: ankanImg,
-        email: "mailto:ankanm@iitbhilai.ac.in",
-        instagram: "https://instagram.com/mondalankan3004"
+        name: "Priyanka",
+        role: "Core Member",
+        image: core('goals', 'priyankaaaaa.webp')
       },
-
       {
-        name: "V Varshitha",
-        role: "DebSoc Head",
-        image: varshithaImg,
-        email: "mailto:vadlamuruvk@iitbhilai.ac.in",
-        instagram: "https://instagram.com/varshitha_411"
-      },
-
-      {
-        name: "Madan Vishvakarma",
-        role: "LitSoc Head (Hindi)",
-        image: madanImg,
-        email: "mailto:madanv@iitbhilai.ac.in"
-      },
-
-      {
-        name: "Kushagra Katare",
-        role: "Website Manager",
-        image: kushagraImg,
-        email: "mailto:kushagrak@iitbhilai.ac.in"
+        name: "Sridula",
+        role: "Core Member",
+        image: core('goals', 'sridula.webp')
       }
-
     ],
     upcomingEvents: [
       {
