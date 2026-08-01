@@ -10,12 +10,22 @@ import { db } from './db.js';
 
 dotenv.config();
 
+/* No fallbacks for secrets: a default JWT_SECRET lets anyone forge an admin
+   token, and a default mail password ends up committed. Fail loudly instead. */
+const required = (name: string): string => {
+  const value = process.env[name];
+  if (!value) {
+    throw new Error(`Missing required env var ${name} — copy .env.example to .env and fill it in`);
+  }
+  return value;
+};
+
 const app = express();
 const port = process.env.PORT || 5000;
-const JWT_SECRET = process.env.JWT_SECRET || 'dev-secret';
-const SMTP_USER = process.env.SMTP_USER || 'xernmark@gmail.com';
-const SMTP_PASSWORD = process.env.SMTP_PASSWORD || 'edgu rwdt gkfl odav';
-const SMTP_SENDER_EMAIL = process.env.SMTP_SENDER_EMAIL || 'xernmark@gmail.com';
+const JWT_SECRET = required('JWT_SECRET');
+const SMTP_USER = required('SMTP_USER');
+const SMTP_PASSWORD = required('SMTP_PASSWORD');
+const SMTP_SENDER_EMAIL = process.env.SMTP_SENDER_EMAIL || SMTP_USER;
 
 const transporter = nodemailer.createTransport({
   service: 'gmail',
