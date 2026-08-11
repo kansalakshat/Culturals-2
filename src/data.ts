@@ -477,7 +477,7 @@ export const CURRENT_COUNCIL: { genSec: CouncilMember, coordinators: CouncilMemb
 
 export const HALL_OF_FAME: CouncilYear[] = [
   {
-    year: '2025–26',
+    year: '2025-26',
     members: [
 
       // 🔥 GEN SEC
@@ -563,7 +563,7 @@ export const HALL_OF_FAME: CouncilYear[] = [
   },
 
   {
-    year: '2024–25',
+    year: '2024-25',
     members: [
 
       // 🔥 GEN SEC
@@ -645,7 +645,7 @@ export const HALL_OF_FAME: CouncilYear[] = [
   },
 
   {
-    year: '2023–24',
+    year: '2023-24',
     members: [
       {
         name: 'Rishit Agarwal',
@@ -679,6 +679,12 @@ export const CLUBS: Club[] = [
     about: 'DesignX is dedicated to exploring the realms of UI/UX, graphic design, and digital illustration. We bridge the gap between aesthetic beauty and functional design.',
     clubMembers: [
       {
+        name: "Parinitha",
+        role: "Coordinator",
+        image: core('designx', 'parinitha.webp'),
+        isCoordinator: true
+      },
+      {
         name: "Ananya Ashtaputre",
         role: "Core Member",
         image: core('designx', 'ananya-ashtaputre.webp')
@@ -707,11 +713,6 @@ export const CLUBS: Club[] = [
         name: "Nishita",
         role: "Core Member",
         image: core('designx', 'nishita.webp')
-      },
-      {
-        name: "Parinitha",
-        role: "Core Member",
-        image: core('designx', 'parinitha.webp')
       },
       {
         name: "Shaoni",
@@ -1418,6 +1419,12 @@ export const CLUBS: Club[] = [
     about: 'Swara is the music club of IIT Bhilai, dedicated to fostering a vibrant musical culture. From classical ragas to modern rock, we celebrate all forms of musical expression.',
     clubMembers: [
       {
+        name: "Ratnabh",
+        role: "Coordinator",
+        image: core('swara', 'ratnabh.webp'),
+        isCoordinator: true
+      },
+      {
         name: "Anushka",
         role: "Core Member",
         image: core('swara', 'anushka.webp')
@@ -1431,11 +1438,6 @@ export const CLUBS: Club[] = [
         name: "Eshaan",
         role: "Core Member",
         image: core('swara', 'eshaan.webp')
-      },
-      {
-        name: "Ratnabh",
-        role: "Core Member",
-        image: core('swara', 'ratnabh.webp')
       },
       {
         name: "Ronak",
@@ -1842,6 +1844,15 @@ export const CLUBS: Club[] = [
         name: "Vidit",
         role: "Secretary",
         image: core('goals', 'vidit-secy.webp'),
+        isCoordinator: true
+      },
+      {
+        // Also Acting Head at Drishya; no GOALS-specific photo in the drive, so
+        // this reuses the Drishya one. The glob spans every club's core folder,
+        // so a cross-club key resolves fine.
+        name: "Pranav Gore",
+        role: "Secretary",
+        image: core('drishya', 'pranav-gore--acting-head.webp'),
         isCoordinator: true
       },
       {
