@@ -61,7 +61,7 @@ export const Navbar = () => {
   const redWidth = activeIndex === 0 ? 0 : markerX ?? 0;
 
   return (
-    <header className="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-[min(97%,1080px)]">
+    <header className="fixed top-5 left-1/2 -translate-x-1/2 z-50 w-[min(97%,1000px)]">
       {/* ---------- desktop: sliding-logo bar ---------- */}
       <nav
         className={cn(

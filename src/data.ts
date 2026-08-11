@@ -403,15 +403,15 @@ export const CURRENT_COUNCIL: { genSec: CouncilMember, coordinators: CouncilMemb
       image: profileImg
     },
     {
-      name: '',
+      name: 'Parinitha',
       role: 'DesignX Coordinator',
-      image: profileImg,
+      image: core('designx', 'parinitha.webp'),
       club: 'designx'
     },
     {
-      name: '',
+      name: 'Ratnabh',
       role: 'Swara Coordinator',
-      image: profileImg,
+      image: core('swara', 'ratnabh.webp'),
       club: 'swara'
     },
 
@@ -456,6 +456,14 @@ export const CURRENT_COUNCIL: { genSec: CouncilMember, coordinators: CouncilMemb
       name: 'Vidit',
       role: 'GOALS Secretary',
       image: core('goals', 'vidit-secy.webp'),
+      club: 'goals'
+    },
+
+    {
+      // No GOALS photo in the drive, so this reuses his Drishya one.
+      name: 'Pranav Gore',
+      role: 'GOALS Secretary',
+      image: core('drishya', 'pranav-gore--acting-head.webp'),
       club: 'goals'
     },
 
